@@ -1,3 +1,7 @@
-# Part 2: Interactive Automobile Sales Dashboard
+## Dashboard Preview
 
-An interactive dashboard built with Python, Plotly, and Dash to explore yearly automobile sales and recession-period statistics.
+### Recession Period Statistics
+![Recession Period Statistics](RecessionReportgraphs (1).png)
+
+### Yearly Statistics
+![Yearly Statistics](YearlyReportgraphs (1).png)
